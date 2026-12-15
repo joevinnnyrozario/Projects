@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+# garbage-classification only (runs on Kaggle GPUs)
+# torch
+# torchvision
