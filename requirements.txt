@@ -4,6 +4,7 @@ matplotlib
 seaborn
 scikit-learn
 jupyter
+pytest
 # garbage-classification only (runs on Kaggle GPUs)
 # torch
 # torchvision
