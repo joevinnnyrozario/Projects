@@ -15,7 +15,7 @@ This notebook is the Kaggle run log for my M.Sc. final project, **Garbage Classi
 - Checked results with multi-seed runs, McNemar tests (Holm-corrected), ablations and a data-leakage check. Frozen features + SVM matched the hybrid model with ~6x faster training.
 - Deployed as a Gradio dashboard with webcam input, Grad-CAM heatmaps and a low-confidence guard.
 
-> The full training code (`prepare_data.py`, `train.py`, the models and the Gradio app) lives in its own repository.
+> The training code (`prepare_data.py`, `train.py`, `utils.py`) is in its own repository: [garbage-classifier](https://github.com/joevinnnyrozario/garbage-classifier).
 
 ## Stack
 
